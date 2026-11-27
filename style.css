@@ -454,4 +454,14 @@ a {
   height: 60px !important; /* Deixa os dois com 60px de altura */
   object-fit: contain;
 }
+.mapa {
+  width: 350px;       /* Define a largura do mapa */
+  max-width: 90%;     /* Garante que não passe da largura da tela no celular */
+  height: auto;       /* Mantém a proporção original */
+  border-radius: 8px; /* Opcional: deixa os cantos levemente arredondados */
+}
+a {
+  color: white;
+  text-decoration: none;
+}
 
