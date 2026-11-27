@@ -423,3 +423,14 @@ ul li a:hover {
     font-weight: bold;
     margin-top: 4px;
 }
+.imagem-mapa {
+    width: 400px; /* Altere esse valor para deixar maior ou menor */
+    max-width: 100%; /* Garante que a imagem não vaze em telas de celular */
+    height: auto; /* Mantém a proporção original sem esticar */
+    border-radius: 8px; /* Opcional: deixa os cantos levemente arredondados */
+}
+a {
+    color: white;
+    text-decoration: none;
+}
+
