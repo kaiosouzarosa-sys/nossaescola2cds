@@ -433,4 +433,20 @@ a {
     color: white;
     text-decoration: none;
 }
+.container-contato {
+  text-align: center; /* Centraliza os textos e links */
+}
+
+.item-rede {
+  display: flex;
+  justify-content: center; /* Centraliza o conjunto ícone + texto na tela */
+  align-items: center;     /* Alinha o texto verticalmente no meio do ícone */
+  gap: 10px;               /* Espaço entre o ícone e o texto */
+  margin-bottom: 15px;
+}
+
+.mapa {
+  display: block;
+  margin: 20px auto;       /* Centraliza a imagem do mapa */
+}
 
