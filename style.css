@@ -449,4 +449,9 @@ a {
   display: block;
   margin: 20px auto;       /* Centraliza a imagem do mapa */
 }
+.icone-social {
+  width: 60px !important;  /* Deixa os dois com 60px de largura (tamanho aproximado do seu WhatsApp) */
+  height: 60px !important; /* Deixa os dois com 60px de altura */
+  object-fit: contain;
+}
 
