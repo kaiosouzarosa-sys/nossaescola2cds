@@ -460,3 +460,8 @@ a {
   height: auto;       /* Mantém a proporção original */
   border-radius: 8px; /* Opcional: deixa os cantos levemente arredondados */
 }
+.cartao-foto {
+  display: flex;
+  flex-direction: column; /* Deixa um item embaixo do outro */
+  align-items: center;    /* Centraliza foto, texto e escudo no meio */
+}
