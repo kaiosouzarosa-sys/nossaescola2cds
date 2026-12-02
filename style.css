@@ -461,7 +461,7 @@ a {
   border-radius: 8px; /* Opcional: deixa os cantos levemente arredondados */
 }
 a {
-  color: white;
+  color: rgb(242, 238, 238);
   text-decoration: none;
 }
 ul {
@@ -481,6 +481,6 @@ li a {
 
 /* Change the link and background color on hover */
 li a:hover {
-  background-color: #555555;
-  color: white;
+  background-color: #000000;
+  color: black;
 }
