@@ -460,27 +460,3 @@ a {
   height: auto;       /* Mantém a proporção original */
   border-radius: 8px; /* Opcional: deixa os cantos levemente arredondados */
 }
-a {
-  color: rgb(242, 238, 238);
-  text-decoration: none;
-}
-ul {
-  list-style-type: none;
-  margin: 0;
-  padding: 0;
-  width: 200px;
-  background-color: #000000;
-}
-
-li a {
-  display: block;
-  color: black;
-  padding: 8px 16px;
-  text-decoration: none;
-}
-
-/* Change the link and background color on hover */
-li a:hover {
-  background-color: #000000;
-  color: black;
-}
