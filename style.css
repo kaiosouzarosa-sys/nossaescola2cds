@@ -464,3 +464,25 @@ a {
   display: block;
   margin: 0 auto; /* Empurra a imagem para o centro horizontal */
 }
+.secao-endereco {
+  text-align: center; /* Centraliza o texto e o link */
+  margin-top: 20px;
+  margin-bottom: 20px;
+}
+
+.mapa-img {
+  display: block; /* Garante que o texto caia para a linha de baixo */
+  margin: 0 auto 15px auto; /* Centraliza a imagem e dá 15px de espaço embaixo dela */
+  max-width: 100%; /* Evita que a imagem quebre em telas menores */
+}
+
+.texto-endereco {
+  color: #ffffff;
+  margin: 0 0 8px 0; /* Dá um pequeno espaço entre o endereço e o link */
+}
+
+.link-maps {
+  color: #4da6ff; /* Cor azul clara para destacar o link no fundo escuro */
+  text-decoration: underline;
+  display: inline-block;
+}
